@@ -104,8 +104,22 @@ points where the definitions depart from the textbook ones are listed here.
   remaining features begin with a licensee. `MGOriginal.lean` defines
   `DerivesSK`, which states the rules as in the literature (no condition on
   merge; move applies only if no other mover begins with the same licensee),
-  and proves that the two presentations generate the same language. The rule
-  shapes of `DerivesSK` were checked against Harkema (2000), §3.2.2.
+  and proves that the two presentations generate the same language. The rules
+  of `DerivesSK` were checked against Stabler & Keenan (2003), p. 347, and
+  Harkema (2000), §3.2.2.
+- **Scope.** Michaelis states his results for Stabler's (1997) original
+  formalism, which also has head movement and covert phrasal movement.
+  Formalised here is the fragment without them, which is the one Stabler &
+  Keenan (2003) define; Michaelis (2001) shows the two are weakly equivalent.
+- **Constructions.** Both translations follow Michaelis. `MGtoMCFG.lean` uses
+  his fixed enumeration of the licensees to index tuple components (1998,
+  Sect. 4); `MCFGtoMG.lean` uses his three families of licensees, with every
+  mover moving exactly once (2001, Sect. 4). The details are adapted to the
+  chain-based setting.
+- **Features.** Stabler & Keenan index all four kinds of feature by a single
+  set `base`. Here category names and licensing features live in separate
+  types, as in Stabler (1997); their grammars are the special case where the
+  two types coincide.
 - **Lexical items** of a Minimalist Grammar are required to have a non-empty
   feature string. An item with no features can take part in no rule and is not
   a complete expression.

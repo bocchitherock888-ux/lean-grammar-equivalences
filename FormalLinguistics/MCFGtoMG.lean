@@ -4,6 +4,11 @@
   Every finite Linear Non-Erasing Multiple Context-Free Grammar (LCFRS / MCFG)
   has a weakly equivalent chain-based Minimalist Grammar (Stabler & Keenan 2003).
 
+  The architecture follows Michaelis (2001), Sect. 4: three families of licensees
+  (one for the components being assembled, one for each of the two arguments), with
+  every mover carrying a single licensee so that it moves exactly once. The details
+  are adapted to the chain-based setting.
+
   Architecture:
   1. First binarize any arbitrary-rank LCFRS `G` into a rank-≤-2 LCFRS `G' = BinMCFG.binarizeMCFG G`.
   2. Compile any rank-≤-2 LCFRS `G` into a Minimalist Grammar `binMCFGToMG G` using a
@@ -1175,7 +1180,7 @@ theorem binMCFGToMG_lang_of_mcfg {G : MCFG N T}
 
 /-! ### Part 5: Soundness (`MG.Derives (binMCFGToMG G) → MGInv G`) -/
 
-/-- Exact inductive invariant characterizing all 16 reachable expression shapes
+/-- Exact inductive invariant characterizing all 18 expression shapes
     of `binMCFGToMG G`. Every constructor has a disjoint syntactic signature. -/
 inductive MGInv (G : MCFG N T) : MGExpr (MGBase N T) MGLic T → Prop where
   | startLex :

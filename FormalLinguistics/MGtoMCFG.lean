@@ -3,7 +3,8 @@
   Every Minimalist Grammar (Stabler & Keenan 2003) has a weakly equivalent
   Linear Non-Erasing Multiple Context-Free Grammar (MCFG / LCFRS).
 
-  Key idea:
+  Key idea (after Michaelis 1998, Sect. 4, who fixes an enumeration of the licensees
+  and indexes the components of each nonterminal by it):
     1. By the sub-suffix property (`MG.Derives.feats_suffix`), every feature stack
        in any derivation lies in the finite list `allFeats G`.
     2. Let `L = allLics G` be the duplicate-free finite list of licensee features

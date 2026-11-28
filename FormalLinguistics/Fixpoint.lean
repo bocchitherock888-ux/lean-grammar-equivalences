@@ -1,6 +1,7 @@
 /-
   Lightweight finite-universe monotone fixpoint helper (pure Lean 4, no Mathlib needed).
-  100% constructive — zero Classical axioms!
+  The iteration is a computable function. Its soundness proof (`fixpoint_sound`) is
+  choice-free; its convergence proof (`fixpoint_closed`) depends on `Classical.choice`.
 -/
 
 namespace FormalLinguistics

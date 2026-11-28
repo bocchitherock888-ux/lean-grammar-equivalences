@@ -13,9 +13,10 @@
        non-empty.
 
   This file defines `MG.DerivesSK`, which follows Stabler & Keenan literally.
-  The rule shapes were checked against Harkema (2000), "A recognizer for
-  minimalist grammars" (IWPT), §3.2.2, whose six inference rules correspond to
-  the constructors below as follows:
+  The rules were checked against Stabler & Keenan (2003), p. 347, whose
+  `merge1`–`merge3`, `move1`–`move2` and (SMC) are the constructors below, and
+  against Harkema (2000), "A recognizer for minimalist grammars" (IWPT),
+  §3.2.2, whose six inference rules correspond to them as follows:
 
       Harkema Merge-1          ↦ `merge1`
       Harkema Merge-2 (δ ≠ ε)  ↦ `merge3` with a lexical selector
@@ -27,6 +28,13 @@
   with Harkema's side condition on Move ("if `γⱼ` is one of the other chains,
   then the first feature of `γⱼ` is not `-f`") rendered as
   `∀ c ∈ ms1 ++ ms2, c.headLic ≠ some f`.
+
+  Two differences from Stabler & Keenan remain. They index all four kinds of
+  feature by a single set `base`, whereas `MG` keeps category names (`Base`)
+  and licensing features (`Lic`) in separate types, as in Stabler (1997); their
+  grammars are the special case `Base = Lic`. And their lexical items may have
+  an empty feature string, which `MG.lex_nonempty` excludes; such an item
+  matches the premise of no rule and is not a complete expression.
 
   We prove:
 

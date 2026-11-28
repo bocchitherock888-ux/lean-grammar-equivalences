@@ -5,6 +5,10 @@
     • Syntactic features: category `x`, selector `=x`, licensor `+f`, licensee `-f`.
     • Expressions: `(isLex, headChain, movers)` obeying the Shortest Move Constraint (SMC).
     • Structure-building operations: `lex`, `merge1`, `merge2`, `merge3`, `move1`, `move2`.
+
+  The SMC is built into the rules as an invariant of every derived expression.
+  Stabler & Keenan impose it on `move` only; `MGOriginal.lean` states their rules
+  literally and proves that both presentations generate the same languages.
 -/
 
 namespace FormalLinguistics
@@ -24,8 +28,8 @@ structure MGChain (Base Lic T : Type) where
   deriving DecidableEq, Repr
 
 /-- A Minimalist Grammar expression:
-    `isLex = true` denotes a lexical item (`:`),
-    `isLex = false` denotes a derived expression (`::`),
+    `isLex = true` denotes a lexical item (`::` in Stabler & Keenan's notation),
+    `isLex = false` denotes a derived expression (`:`),
     `head` is the main chain, and `movers` are pending displaced chains. -/
 structure MGExpr (Base Lic T : Type) where
   isLex : Bool

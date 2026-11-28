@@ -1,5 +1,6 @@
 /-
-  2-Standard Greibach Normal Form → AB Categorial Grammar (Bar-Hillel, Gaifman & Shamir 1960)
+  2-Standard Greibach Normal Form → AB Categorial Grammar
+  (the hard direction of Bar-Hillel, Gaifman & Shamir 1960, reached here via Greibach normal form)
   Every rule in 2-GNF maps directly to a lexical category of slash-depth ≤ 2:
     • U → a       ↦  (a, atom U)
     • U → a V     ↦  (a, atom U / atom V)

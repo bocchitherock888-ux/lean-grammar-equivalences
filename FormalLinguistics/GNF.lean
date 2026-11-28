@@ -1,5 +1,6 @@
 /-
-  2-Standard Greibach Normal Form via Rosenkrantz's Left-Corner Transform (1967)
+  2-Standard Greibach Normal Form via a left-corner construction
+  (in the tradition of Rosenkrantz 1967 and Rosenkrantz & Lewis 1970; cf. Blum & Koch 1999)
   Every CNF grammar is converted into an equivalent 2-GNF grammar whose rules all have the shape:
     • U → a
     • U → a V
@@ -36,7 +37,7 @@ def Lang (G : GNF2 N T) (w : List T) : Prop :=
 
 end GNF2
 
-/-- Nonterminals of the Rosenkrantz Left-Corner Transform:
+/-- Nonterminals of the left-corner construction:
     `orig A` represents `A`;
     `diff A X` represents the suffix remaining to the right of a left-corner `X` inside an `A`-tree. -/
 inductive GNFNT (N : Type) where
@@ -121,7 +122,7 @@ theorem leftChain_mem_allBinLHS {G : CNF N T} {A X : N} {w : List T}
     exact List.mem_map.mpr ⟨(A, X, Y), hb, rfl⟩
   | step _ _ _ ih => exact ih
 
-/-- Rosenkrantz's Left-Corner Transform: CNF → 2-Standard GNF. -/
+/-- The left-corner construction: CNF → 2-Standard GNF. -/
 def cnfToGNF [DecidableEq N] (G : CNF N T) : GNF2 (GNFNT N) T where
   start := GNFNT.orig G.start
   -- Rule 1: orig A → a   (when A → a)
@@ -251,7 +252,7 @@ theorem cnfToGNF_complete [DecidableEq N] {G : CNF N T} {A : N} {w : List T}
     left; left
     exact ⟨A, hA_in, (X, a), htmX, rfl⟩
 
-/-- Rosenkrantz 2-GNF Theorem: `cnfToGNF G` generates the exact same language as `G`. -/
+/-- 2-GNF theorem: `cnfToGNF G` generates the exact same language as `G`. -/
 theorem cnfToGNF_lang [DecidableEq N] (G : CNF N T) (w : List T) :
     (cnfToGNF G).Lang w ↔ G.Lang w :=
   ⟨cnfToGNF_sound, cnfToGNF_complete⟩
