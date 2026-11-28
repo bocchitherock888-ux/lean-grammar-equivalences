@@ -91,7 +91,8 @@ lake build
 A clean build takes a few seconds. The build prints the result of
 `#print axioms` for each headline theorem; all of them depend on at most
 `propext`, `Classical.choice` and `Quot.sound` (and several of them, including
-cut admissibility for the Lambek calculus, do not use `Classical.choice`).
+cut admissibility and interpolation for the Lambek calculus, do not use
+`Classical.choice`).
 
 ## Layout
 
@@ -196,14 +197,15 @@ times: in HOL4 (Barthwal & Norrish), in Isabelle/HOL (the *Context-Free
 Grammars and Languages* and *Greibach Normal Form* entries of the Archive of
 Formal Proofs), and in Lean 4, where Mathlib defines context-free grammars,
 [Langlib](https://github.com/nielstron/langlib) has a verified Chomsky normal
-form, and [atlas-lean](https://github.com/facebookresearch/atlas-lean) includes
+form, and [atlas-lean](https://github.com/facebookresearch/atlas-lean) defines
 Greibach normal form. The normal-form files here are a self-contained route to
 the categorial-grammar theorem and are not claimed as new.
 
-The Lambek calculus has been formalised in Coq, HOL4 and Agda at the level of
-the calculus (equivalence of presentations, cut elimination). We are not aware
-of an earlier formalisation of its interpolation theorem, or of any
-machine-checked proof that Lambek grammars generate only context-free
+The Lambek calculus has been formalised at the level of the calculus (for
+instance in Coq and HOL4, covering equivalence of presentations and the
+subformula property). We are not aware of an earlier formalisation of
+interpolation with occurrence bounds for the associative Lambek calculus `L`,
+or of any machine-checked proof that Lambek grammars generate only context-free
 languages.
 [linglib](https://github.com/linglib-community/linglib) formalises a wide range
 of linguistic theory in Lean 4, including CCG derivations and Minimalist

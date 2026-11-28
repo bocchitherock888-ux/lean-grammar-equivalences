@@ -91,7 +91,7 @@ macro "occ_bound" : tactic =>
   `(tactic| focus
       simp only [occList_append, occList_cons, occList_nil, LType.occ, List.append_assoc,
         List.cons_append, List.nil_append, List.singleton_append] at *
-      omega)
+      refine ⟨?_, ?_⟩ <;> omega)
 
 theorem main [DecidableEq P] {Ξ : List (LType P)} {C : LType P} (h : LDer0 Ξ C) :
     ∀ L S R : List (LType P), Ξ = L ++ S ++ R → S ≠ [] → IP L S R C := by

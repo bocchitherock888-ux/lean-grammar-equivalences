@@ -311,7 +311,7 @@ theorem cl_le [DecidableEq P] (s : FGWord P) :
       · rw [ite_of_pos hc]
         have := ih w
         simp only [List.length_cons]
-        omega
+        exact ⟨by omega, by omega⟩
       · rw [ite_of_neg hc]
         simp
 
