@@ -53,6 +53,13 @@ language is proved to be exactly `{ aⁿ bⁿ cⁿ | n ≥ 1 }`, the Minimalist 
 obtained from it by the translation, and a hand-written nine-item Minimalist
 Grammar that generates every `aⁿ bⁿ cⁿ`.
 
+## Write-ups
+
+Full mathematical expositions mirroring the Lean 4 formalizations (with every intermediate lemma, structural invariant, and axiom audit) are attached to the [`v1.0` release](https://github.com/bocchitherock888-ux/lean-grammar-equivalences/releases/tag/v1.0):
+
+- **Part 1 (Bar-Hillel, Gaifman & Shamir, 1960):** [*A Mechanized Proof of the Bar-Hillel–Gaifman–Shamir Theorem in Lean 4*](https://github.com/bocchitherock888-ux/lean-grammar-equivalences/releases/download/v1.0/BarHillel_Gaifman_Shamir_Lean4.pdf) (38 pp.)
+- **Part 2 (Michaelis, 1998/2001 & Harkema, 2001):** [*A Mechanized Proof of the Michaelis–Harkema Equivalence Theorem in Lean 4*](https://github.com/bocchitherock888-ux/lean-grammar-equivalences/releases/download/v1.0/Michaelis_Harkema_MG_MCFG_Lean4.pdf) (60 pp.)
+
 ## Building
 
 Requires [elan](https://github.com/leanprover/elan). The toolchain is pinned to
