@@ -1,0 +1,8 @@
+.lake/
+.DS_Store
+
+# Paper drafts are kept out of version control until they have been checked.
+report/
+
+# Copyrighted reference papers used for checking; not redistributed.
+refs/

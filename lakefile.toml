@@ -1,0 +1,6 @@
+name = "FormalLinguistics"
+version = "0.1.0"
+defaultTargets = ["FormalLinguistics"]
+
+[[lean_lib]]
+name = "FormalLinguistics"
