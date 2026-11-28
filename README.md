@@ -1,7 +1,7 @@
 # Grammar equivalences in Lean 4
 
 [![Lean 4 Build](https://github.com/bocchitherock888-ux/lean-grammar-equivalences/actions/workflows/ci.yml/badge.svg)](https://github.com/bocchitherock888-ux/lean-grammar-equivalences/actions/workflows/ci.yml)
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24622877.svg)](https://doi.org/10.5281/zenodo.24622877)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24623556.svg)](https://doi.org/10.5281/zenodo.24623556)
 
 Machine-checked proofs of three classical weak-equivalence theorems from
 mathematical linguistics, in Lean 4. The Lean package is called
@@ -239,17 +239,17 @@ or of chain-based Minimalist Grammars in a proof assistant.
 
 ## Citation
 
-If you reference this formalization, you can cite the archived `v1.0` release:
+If you reference this formalization, you can cite the archived `v2.0` release:
 
 ```bibtex
 @software{bocchitherock888ux_2026_formal_linguistics,
   author  = {bocchitherock888-ux},
   title   = {FormalLinguistics: Machine-Checked Grammar Equivalences in Lean 4},
-  version = {v1.0},
+  version = {v2.0},
   year    = {2026},
   month   = nov,
-  doi     = {10.5281/zenodo.24622877},
-  url     = {https://doi.org/10.5281/zenodo.24622877}
+  doi     = {10.5281/zenodo.24623556},
+  url     = {https://doi.org/10.5281/zenodo.24623556}
 }
 ```
 
