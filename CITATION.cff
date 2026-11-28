@@ -4,9 +4,9 @@ title: "FormalLinguistics: Machine-Checked Grammar Equivalences in Lean 4"
 type: software
 authors:
   - alias: "bocchitherock888-ux"
-version: "v2.0"
+version: "v2.1"
 date-released: "2026-11-28"
-doi: "10.5281/zenodo.24623556"
+doi: "10.5281/zenodo.24626843"
 license: MIT
 repository-code: "https://github.com/bocchitherock888-ux/lean-grammar-equivalences"
 keywords:

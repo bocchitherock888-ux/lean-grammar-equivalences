@@ -1,7 +1,7 @@
 # Grammar equivalences in Lean 4
 
 [![Lean 4 Build](https://github.com/bocchitherock888-ux/lean-grammar-equivalences/actions/workflows/ci.yml/badge.svg)](https://github.com/bocchitherock888-ux/lean-grammar-equivalences/actions/workflows/ci.yml)
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24623556.svg)](https://doi.org/10.5281/zenodo.24623556)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24626843.svg)](https://doi.org/10.5281/zenodo.24626843)
 
 Machine-checked proofs of three classical weak-equivalence theorems from
 mathematical linguistics, in Lean 4. The Lean package is called
@@ -74,10 +74,11 @@ Grammar that generates every `aⁿ bⁿ cⁿ`.
 
 ## Write-ups
 
-Full mathematical expositions mirroring the Lean 4 formalizations (with every intermediate lemma, structural invariant, and axiom audit) are archived on Zenodo and attached to the [`v1.0` release](https://github.com/bocchitherock888-ux/lean-grammar-equivalences/releases/tag/v1.0):
+Full mathematical expositions mirroring the Lean 4 formalizations (with every intermediate lemma, structural invariant, and axiom audit) are archived on Zenodo and attached to the GitHub releases:
 
 - **Part 1 (Bar-Hillel, Gaifman & Shamir, 1960):** [*A Mechanized Proof of the Bar-Hillel–Gaifman–Shamir Theorem in Lean 4*](https://github.com/bocchitherock888-ux/lean-grammar-equivalences/releases/download/v1.0/BarHillel_Gaifman_Shamir_Lean4.pdf) (38 pp.) · DOI: [10.5281/zenodo.24623324](https://doi.org/10.5281/zenodo.24623324)
 - **Part 2 (Michaelis, 1998/2001 & Harkema, 2001):** [*A Mechanized Proof of the Michaelis–Harkema Equivalence Theorem in Lean 4*](https://github.com/bocchitherock888-ux/lean-grammar-equivalences/releases/download/v1.0/Michaelis_Harkema_MG_MCFG_Lean4.pdf) (60 pp.) · DOI: [10.5281/zenodo.24623376](https://doi.org/10.5281/zenodo.24623376)
+- **Part 3 (Pentus, 1993 & Lambek Interpolation):** [*A Mechanized Proof of Pentus's Theorem and Lambek Interpolation in Lean 4*](https://github.com/bocchitherock888-ux/lean-grammar-equivalences/releases/download/v2.1/Pentus_Lambek_Interpolation_Lean4.pdf) (41 pp.)
 
 ## Building
 
@@ -241,17 +242,17 @@ or of chain-based Minimalist Grammars in a proof assistant.
 
 ## Citation
 
-If you reference this formalization, you can cite the archived `v2.0` release:
+If you reference this formalization, you can cite the archived `v2.1` release:
 
 ```bibtex
 @software{bocchitherock888ux_2026_formal_linguistics,
   author  = {bocchitherock888-ux},
   title   = {FormalLinguistics: Machine-Checked Grammar Equivalences in Lean 4},
-  version = {v2.0},
+  version = {v2.1},
   year    = {2026},
   month   = nov,
-  doi     = {10.5281/zenodo.24623556},
-  url     = {https://doi.org/10.5281/zenodo.24623556}
+  doi     = {10.5281/zenodo.24626843},
+  url     = {https://doi.org/10.5281/zenodo.24626843}
 }
 ```
 
