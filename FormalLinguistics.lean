@@ -14,3 +14,10 @@ import FormalLinguistics.MGtoMCFG
 import FormalLinguistics.MCFGtoMG
 import FormalLinguistics.MGMCFGEquiv
 import FormalLinguistics.MGOriginal
+import FormalLinguistics.Lambek
+import FormalLinguistics.LambekCore
+import FormalLinguistics.LambekCut
+import FormalLinguistics.LambekInterpolation
+import FormalLinguistics.LambekFreeGroup
+import FormalLinguistics.LambekThin
+import FormalLinguistics.LambekPentus
