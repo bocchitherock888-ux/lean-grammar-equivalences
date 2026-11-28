@@ -1,5 +1,7 @@
 # Grammar equivalences in Lean 4
 
+[![Lean 4 Build](https://github.com/bocchitherock888-ux/lean-grammar-equivalences/actions/workflows/ci.yml/badge.svg)](https://github.com/bocchitherock888-ux/lean-grammar-equivalences/actions/workflows/ci.yml)
+
 Machine-checked proofs of two classical weak-equivalence theorems from
 mathematical linguistics, in Lean 4. The Lean package is called
 `FormalLinguistics`.
@@ -35,10 +37,12 @@ theorem cfg_to_abg_unidirectional_depth2 {N T : Type} [DecidableEq N] [Decidable
 theorem michaelis_harkema_equivalence_SK {T : Type} (L : List T → Prop) :
     IsMGLangSK L ↔ IsMCFGLang L
 
--- FormalLinguistics/MGMCFGEquiv.lean  (both translations, as language equalities)
+-- FormalLinguistics/MGtoMCFG.lean
 theorem MGtoMCFG.mgToMCFG_lang [DecidableEq Base] [DecidableEq Lic]
     (G : MG Base Lic T) (w : List T) :
     (mgToMCFG G).Lang w ↔ G.Lang w
+
+-- FormalLinguistics/MCFGtoMG.lean
 theorem MCFGtoMG.mcfgToMG_lang (G : MCFG N T) (w : List T) :
     (mcfgToMG G).Lang w ↔ G.Lang w
 ```
@@ -58,8 +62,9 @@ lake build
 ```
 
 A clean build takes a few seconds. The build prints the result of
-`#print axioms` for each headline theorem; all of them depend only on
-`propext`, `Classical.choice` and `Quot.sound`.
+`#print axioms` for each headline theorem; all of them depend on at most
+`propext`, `Classical.choice` and `Quot.sound` (and four of them do not use
+`Classical.choice`).
 
 ## Layout
 
@@ -167,3 +172,7 @@ or of chain-based Minimalist Grammars in a proof assistant.
   *Theoretical Computer Science* 293, 345–363, 2003.
 - K. Vijay-Shanker, D. Weir, A. Joshi. Characterizing structural descriptions
   produced by various grammatical formalisms. *ACL*, 1987.
+
+## License
+
+Released under the [MIT License](LICENSE).

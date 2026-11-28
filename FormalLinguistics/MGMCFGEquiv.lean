@@ -246,7 +246,7 @@ theorem abcMCFG_lang_iff (w : List ABCTerm) :
     change MCFG.Yield abcMCFG .S [abcWord n]
     simpa [rJoin, MCFG.evalYield, MCFG.evalComp, abcWord, List.append_assoc] using hy
 
-/-- Automatically compiled Minimalist Grammar for `{ a^n b^n c^n | n ≥ 1 }` via Harkema's compiler. -/
+/-- Automatically compiled Minimalist Grammar for `{ a^n b^n c^n | n ≥ 1 }` via `MCFGtoMG.mcfgToMG`. -/
 def abcCompiledMG := MCFGtoMG.mcfgToMG abcMCFG
 
 /-- Exact language theorem transferred automatically to `abcCompiledMG`. -/

@@ -1634,7 +1634,7 @@ theorem binMCFGToMG_lang {G : MCFG N T}
     (binMCFGToMG G).Lang w ↔ G.Lang w :=
   ⟨mcfg_of_binMCFGToMG_lang hrank, binMCFGToMG_lang_of_mcfg hrank⟩
 
-/-! ### Part 6: General Harkema (2001) Theorem (`MCFG → MG`, Arbitrary Rank) -/
+/-! ### Part 6: General `MCFG → MG` Theorem (Arbitrary Rank; Michaelis 2001 / Harkema 2001) -/
 
 /-- The Minimalist Grammar weakly equivalent to ANY finite Linear Non-Erasing MCFG `G`
     (of arbitrary rank `k`), obtained by binarizing `G` and compiling via the 3-bank compiler. -/
