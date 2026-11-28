@@ -29,12 +29,15 @@
   then the first feature of `γⱼ` is not `-f`") rendered as
   `∀ c ∈ ms1 ++ ms2, c.headLic ≠ some f`.
 
-  Two differences from Stabler & Keenan remain. They index all four kinds of
-  feature by a single set `base`, whereas `MG` keeps category names (`Base`)
-  and licensing features (`Lic`) in separate types, as in Stabler (1997); their
-  grammars are the special case `Base = Lic`. And their lexical items may have
-  an empty feature string, which `MG.lex_nonempty` excludes; such an item
-  matches the premise of no rule and is not a complete expression.
+  Three minor differences from Stabler & Keenan remain. They index all four
+  kinds of feature by a single set `base`, whereas `MG` keeps category names
+  (`Base`) and licensing features (`Lic`) in separate types, as in Stabler
+  (1997); their grammars are the special case `Base = Lic`. Their lexical items
+  may have an empty feature string, which `MG.lex_nonempty` excludes, and their
+  merge/move rules require the remaining feature string `γ` of the head chain
+  to be non-empty (`γ ∈ F⁺`), whereas `DerivesSK` permits `γ = []`; in both
+  cases, an empty head-chain feature string matches the premise of no rule and
+  is not a complete expression, so the generated language is unaffected.
 
   We prove:
 

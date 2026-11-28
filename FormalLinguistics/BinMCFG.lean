@@ -1,6 +1,6 @@
 /-
   MCFG / LCFRS Binarization (Rank-≤-2 Normal Form)
-  Every finite Linear Non-Erasing MCFG `G` of arbitrary rank is constructively
+  Every finite Linear Non-Erasing MCFG `G` of arbitrary rank is computably
   transformed into a weakly equivalent Linear Non-Erasing MCFG `binarizeMCFG G`
   whose every rule has at most 2 RHS nonterminals (`r.rhs.length ≤ 2`).
 -/

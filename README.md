@@ -173,6 +173,15 @@ or of chain-based Minimalist Grammars in a proof assistant.
 - K. Vijay-Shanker, D. Weir, A. Joshi. Characterizing structural descriptions
   produced by various grammatical formalisms. *ACL*, 1987.
 
+## Acknowledgments / AI-assistance note
+
+Large language model assistants (Gemini and Claude) were used to assist in
+drafting the Lean 4 proof scripts and documentation. The author directed the
+formalization, audited the definitions and literature attributions against the
+primary sources, and takes full responsibility for the repository; all theorems
+are independently verified by the Lean 4.36.0 kernel with no `sorry` and no
+custom axioms.
+
 ## License
 
 Released under the [MIT License](LICENSE).

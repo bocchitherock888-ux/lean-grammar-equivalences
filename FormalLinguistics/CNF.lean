@@ -1,6 +1,6 @@
 /-
   Chomsky Normal Form (Chomsky, 1959)
-  Complete constructive pipeline: CFG → BinCFG → NoEpsCFG → CNF,
+  Complete computable pipeline: CFG → BinCFG → NoEpsCFG → CNF,
   preserving all non-empty strings (`CNF.Lang w ↔ CFG.Lang w ∧ w ≠ []`).
 -/
 

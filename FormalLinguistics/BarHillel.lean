@@ -27,7 +27,7 @@ import FormalLinguistics.CFGtoABG
 
 namespace FormalLinguistics
 
-/-- Full constructive translation: arbitrary finite CFG → finite AB Categorial Grammar. -/
+/-- Full computable translation: arbitrary finite CFG → finite AB Categorial Grammar. -/
 def cfgToABG [DecidableEq N] [DecidableEq T] (G : CFG N T) : ABG (GNFNT (BinNT N T)) T :=
   GNFtoABG.toABG (CNFtoGNF.cnfToGNF (cfgToCNF G))
 

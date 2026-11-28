@@ -1,6 +1,6 @@
 /-
   Concrete Linguistics Demo:
-  A small English fragment ("the cat chases the mouse") written as a Montague-style
+  A small English fragment ("the cat chases the mouse") written as an
   AB Categorial Grammar, automatically translated into a Chomskyan CFG, and verified
   in Lean 4!
 -/
@@ -9,7 +9,7 @@ import FormalLinguistics.BarHillel
 
 namespace FormalLinguistics.Examples
 
-/-- Atomic syntactic categories (Montague / Ajdukiewicz-Bar-Hillel style). -/
+/-- Atomic syntactic categories (Ajdukiewicz–Bar-Hillel style). -/
 inductive EngCat where
   | S   -- Sentence
   | NP  -- Noun Phrase
