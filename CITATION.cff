@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use or reference this formalization, please cite the archived release."
+title: "FormalLinguistics: Machine-Checked Grammar Equivalences in Lean 4"
+type: software
+authors:
+  - alias: "bocchitherock888-ux"
+version: "v1.0"
+date-released: "2026-11-28"
+doi: "10.5281/zenodo.24622877"
+license: MIT
+repository-code: "https://github.com/bocchitherock888-ux/lean-grammar-equivalences"
+keywords:
+  - lean4
+  - formal-verification
+  - formal-linguistics
+  - categorial-grammar
+  - context-free-grammar
+  - minimalist-grammar
+  - mcfg
+  - lcfrs
